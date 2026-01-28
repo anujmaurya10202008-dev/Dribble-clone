@@ -1,0 +1,344 @@
+@font-face {
+  font-family: fo1;
+  src: url(Antigritas.ttf);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body{
+  width: 100%;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background-color: rgb(255, 255, 255);
+}
+
+
+.navbar{
+height: 90px;
+width: 100%;
+padding: 0 40px;
+display: flex;
+align-items: center;
+
+
+
+}
+
+.dr{
+display: flex;
+transform: translateX(-20px);
+margin-bottom: 10px;
+}
+.link{
+display: flex;
+gap: 30px;
+margin-left: 100px;
+
+}
+
+.link a{
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  
+  
+}
+
+.dr>h1{
+  font-size:30px;
+  font-family: fo1;
+  transform: translateX(30px);
+  font-weight: 10px;
+  margin-top: 10px;
+  
+}
+
+#but{
+  display: flex;
+margin-left: 500px;
+gap: 20px;
+}
+#firstb{
+  background-color: transparent;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#secondb{
+
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 50px;
+  background-color: black;
+  color: white;
+  border: black;
+    cursor: pointer;
+}
+
+.bott{
+  height: 500px;
+  width: 100%;
+  background-color: rgb(248, 248, 248);
+  position: relative;
+  background-color: rgb(255, 255, 255);
+}
+#left{
+  width: 700px;
+  padding: 30px 100px;
+}
+h1{
+  font-size: 60px;
+}
+p{
+padding: 10px 0;
+}
+
+
+#vid{
+  height: 450px;
+  width: 600px;
+  position: absolute;
+  right: 80px;
+  top: 8px;
+  border-radius: 25px;
+  overflow: hidden; 
+
+}
+#vid video{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.lftop{
+  position: absolute;
+ top: 65%;
+ left: 100px;
+ 
+}
+.lftbut{
+  width: 600px;
+  display: flex;
+  gap: 30px;
+}
+.lftbut button{
+  padding: 5px 10px;
+  border-radius: 20px;
+  border: none;
+  background-color:transparent;
+  color: rgb(8, 8, 8);
+  font-size: 15px;
+  font-weight: 5000px;
+  cursor: pointer;
+}
+.lftbut button:hover{
+  padding: 5px 10px;
+  border-radius: 20px;
+  border: none;
+  background-color:rgba(0, 0, 0, 0.658);
+  color: rgb(236, 236, 236);
+  font-size: 15px;
+  font-weight: 5000px;
+  cursor: pointer;
+}
+
+.search{
+font-size: 15px;
+padding: 10px 20px;
+width: 500px;
+margin-top: 20px;
+border-radius: 50px;
+border: none;
+border-color: transparent;
+background-color: aliceblue;
+
+background-image: url(https://cdn.jsdelivr.net/npm/remixicon@4.6.0/icons/System/search-line.svg
+);
+background-repeat: no-repeat;
+background-position: right 18px center;
+background-size: 18px;
+}
+
+.search:hover{
+  background-color: white;
+  border: 2px solid rgba(0, 0, 0, 0.322);
+ 
+}
+
+.both{
+  width: 500px;
+  display: flex;
+  padding: 20px 20px;
+
+ gap: 20px;
+ align-items: center;
+ 
+}
+.both button{
+ padding: 3px 8px;
+ border-radius: 50px;
+ border: 1px solid  rgba(0, 0, 0, 0.089);
+ background-color: aliceblue;
+ cursor: pointer;
+ 
+ 
+}
+.botoo{
+  height: 100px;
+  width: 100%;
+  background-color: red;
+}
+.imgb{
+  height: 100px;
+width: 90%;
+margin-left: 110px;
+display: flex;
+align-items: center;
+gap: 50px;
+background-color:aliceblue;
+border-radius: 50px;
+
+}
+.imgb button{
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-weight: 500px;
+  border: 2px solid rgba(0, 0, 0, 0.514);
+  margin-left: 20px;
+  cursor: pointer;
+}
+.imgb p{
+  color: rgba(0, 0, 0, 0.705);
+}
+
+.nav2{
+height: 100px;
+width: 80%;
+
+display: flex;
+align-items: flex-end;
+gap: 50px; 
+margin-left: 100px ;
+}
+
+.btn2 button{
+  font-size: 15px;
+  padding: 10px 20px;
+ font-weight: 400;
+ border: 2px solid rgba(0, 0, 0, 0.705);
+ transform: translateY(10px);
+ cursor: pointer;
+}
+
+.menu{
+  display: flex;
+  gap: 30px;
+}
+.menu a{
+  text-decoration: none;
+  color: black;
+  font-weight:600;
+  gap: 20px;
+}
+.botc{
+  width: 100%;
+  background-color: rgb(253, 246, 246);
+  display: flex; 
+  gap: 30px;
+  flex-wrap: wrap;
+  
+  justify-content: center;
+  padding-top: 50px;
+ 
+  
+
+
+ 
+  
+}
+
+.cards{
+  height: 200px;
+  width: 250px;
+  background-color: rgb(0, 0, 0);
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  cursor: pointer;
+  
+  
+
+
+}
+
+.cards img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+ 
+}
+.botm{
+  height: 60px;
+  width: 100%;
+  background: linear-gradient(transparent, black);
+  position: absolute;
+  bottom: -60px;
+  
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  align-items: center;
+  transition: all ease 0.5s;
+  
+}
+
+.cards:hover .botm{
+  bottom: 0;
+}
+
+.botm i{
+
+  background-color: white;
+  border-radius: 50%;
+  padding: 7px;
+
+ 
+}
+  
+
+#foot{
+  margin-top: 30px;
+padding: 50px;
+
+display: flex;
+justify-content: space-evenly;
+}
+#foot button{
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  background-color: rgba(0, 0, 0, 0.767);
+  color: white;
+  transform: translateX(-10px);
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
